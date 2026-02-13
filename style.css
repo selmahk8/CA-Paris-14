@@ -1,0 +1,1578 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root {
+    --bg-primary: #000;
+    --bg-secondary: #0a0a0a;
+    --bg-card: #111;
+    --bg-modal: #1a1a1a;
+    --bg-input: #222;
+    --text-primary: #fff;
+    --text-secondary: #ccc;
+    --text-headings: #fff;
+    --border-color: #666;
+    --border-input: #444;
+    --accent-primary: #7F00FF;
+    /* Updated to requested red color */
+    --accent-secondary: rgb(100, 8, 8);
+    --accent-hover: #7F00FF;
+    /* Darker red for hover */
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --shadow-accent: rgba(229, 9, 20, 0.4);
+    /* Updated accent shadow color */
+    --nav-mobile-bg: rgb(127, 0, 255);
+}
+
+body.light-theme {
+    --bg-primary: #fdf6e3;
+    /* Cream background */
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-modal: #ffffff;
+    --bg-input: #e9ecef;
+    --text-primary: #5a5a5a;
+    --text-secondary: #333;
+    --text-headings: #111;
+    --border-color: #ddd;
+    --border-input: #ccc;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --nav-mobile-bg: #f8f9fa;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Roboto", serif;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+button,
+a,
+.dropdown-toggle {
+    cursor: pointer;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+main.blurred {
+    filter: blur(5px);
+    transition: filter 0.3s ease;
+}
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Orbitron", serif;
+    color: var(--text-headings);
+}
+
+section {
+    padding: 80px 0;
+    min-height: 80vh;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 4rem;
+    font-size: 2.5rem;
+    color: var(--text-headings);
+}
+
+.section-title span {
+    color: var(--accent-primary);
+}
+
+/* Base button styles - Modified for consistency */
+button,
+.btn {
+    padding: 0.8rem 2.2rem;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    border-radius: 12px;
+    /* Increased rounding for better look */
+    border: none;
+    /* Resetting border */
+    background-color: var(--accent-primary);
+    box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+button:focus,
+.btn:focus {
+    outline: none;
+}
+
+button:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+}
+
+button:hover,
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px var(--shadow-accent);
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* 1. Login Button Style (Transparent) */
+.btn-outline {
+    color: #fff;
+    box-shadow: none;
+}
+
+.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Subtle light gray hover */
+    border-color: #fff;
+    transform: translateY(-3px);
+    box-shadow: none;
+}
+
+/* Overriding the base hover for this style */
+.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: #fff;
+    color: #fff;
+    box-shadow: none;
+}
+
+
+/* 2. Sign Up Button Style (Solid Red) */
+.btn-signup {
+    background-color: var(--accent-primary);
+    padding: 0.4rem;
+    /* Large padding */
+    border-radius: 999px;
+    /* Pill shape */
+    color: white;
+    font-weight: bold;
+    border: 1px solid var(--accent-primary);
+}
+
+.btn-signup:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* 3. Start Free Trial Button Style (CTA, Pill-shaped) */
+.home .buttons .btn-promo {
+    padding: 1rem 2.5rem;
+    /* Large padding */
+    border-radius: 999px;
+    /* Pill shape */
+    font-weight: bold;
+    border: 1px solid var(--accent-primary);
+    background-color: var(--accent-primary);
+}
+
+.home .buttons .btn-promo:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* Persistent violet button: garde le fond violet en permanence et neutralise l'effet hover */
+.btn-violet {
+    background-color: var(--accent-primary);
+    color: #fff;
+    border: 1px solid var(--accent-primary);
+    box-shadow: 0 4px 15px var(--shadow-color);
+    transition: none;
+}
+.btn-violet:hover,
+.btn-violet:focus {
+    background-color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+    transform: none !important;
+    box-shadow: 0 4px 15px var(--shadow-color) !important;
+    color: #fff !important;
+}
+
+/* 4. Join The Club Button Style (CTA, Pill-shaped, Outline) */
+.home .buttons .btn-subscribe.btn-outline {
+    padding: 1rem 2.5rem;
+    /* Large padding */
+    border-radius: 999px;
+    /* Pill shape */
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid var(--text-secondary);
+    /* Thin gray border */
+    box-shadow: none;
+}
+
+.home .buttons .btn-subscribe.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: #fff;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: none;
+}
+
+.icon {
+    padding: 0.85rem 0.85rem;
+    font-size: 15px;
+    line-height: 15px;
+    font-weight: 500;
+    color: var(--text-primary);
+    text-transform: capitalize;
+    border: 2px solid var(--accent-secondary);
+    background-color: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 6px var(--shadow-color);
+    border-radius: 5px;
+}
+
+.icon:hover {
+    background-color: var(--accent-secondary);
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    transition: top 0.3s, background-color 0.3s;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: visible;
+}
+
+.header .logo-link {
+    font-family: "Orbitron", serif;
+    display: flex;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.header .logo-link span {
+    font-family: "Orbitron", serif;
+    display: flex;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--accent-primary);
+}
+
+/* Header logo image styling */
+.header-logo-img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    margin-right: 1rem;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navigation .link {
+    font-family: "Noto Sans", serif;
+    font-size: 16.5px;
+    color: var(--text-primary);
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+
+.navigation .link.active {
+    color: var(--text-headings);
+}
+
+.navigation .link.active::after {
+    width: 100%;
+}
+
+.navigation .link:hover {
+    color: var(--text-headings);
+}
+
+
+.navigation .link::after {
+    position: absolute;
+    content: '';
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 0%;
+    background-color: var(--accent-primary);
+    transition: all 0.4s ease;
+}
+
+.navigation .link:hover::after {
+    width: 100%;
+}
+
+/* Dropdown Menu */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-toggle i {
+    margin-left: 0.25rem;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover .dropdown-toggle i {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 150%;
+    right: 0;
+    width: 180px;
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 0 8px 16px var(--shadow-color);
+    padding: 0.5rem 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, top 0.3s ease;
+    z-index: 1001;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    top: 100%;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: var(--text-primary);
+    font-size: 15px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dropdown-item:hover {
+    background-color: var(--accent-primary);
+    color: #fff;
+}
+
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+}
+
+/* Floating Icons Behind Header */
+.floating-icons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.floating-icons i {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.05);
+    animation: float 20s infinite linear;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(-100vh) rotate(720deg);
+    }
+}
+
+/* Home Section */
+.home {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.home::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, var(--bg-secondary), var(--bg-primary));
+    z-index: -1;
+}
+
+.home::after {
+    content: '';
+    position: absolute;
+    bottom: -50%;
+    right: -15%;
+    width: 100%;
+    height: 100%;
+    background: var(--accent-primary);
+    transform: rotate(45deg);
+    z-index: 0;
+    opacity: 0.1;
+}
+
+
+.home .container {
+    padding-top: 100px;
+    position: relative;
+    z-index: 10;
+}
+
+.home .items {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    align-items: center;
+    gap: 3.2rem;
+}
+
+@keyframes slow-pan {
+    0% {
+        transform: scale(1.05) translate(0, 0);
+    }
+
+    50% {
+        transform: scale(1.1) translate(-10px, 5px);
+    }
+
+    100% {
+        transform: scale(1.05) translate(0, 0);
+    }
+}
+
+.home .item-image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    filter: drop-shadow(0 10px 20px var(--shadow-color));
+    border-radius: 10px;
+   /* animation: slow-pan 12s infinite ease-in-out; */   /* Cette fonction donne un effet au logo, un mouvement lent de zoom et de déplacement */
+}
+
+.home .item {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.home .title {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.home .title.typing::after {
+    content: '|';
+    animation: blink 1s infinite;
+    color: var(--accent-primary);
+    font-weight: 100;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.home .title strong {
+    font-family: "Orbitron", serif;
+    color: var(--accent-primary);
+}
+
+.home .item .desc {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.home .item .desc p {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--text-secondary);
+}
+
+.home .item-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.home .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.4rem;
+}
+
+.mobile-auth-buttons {
+    display: none;
+}
+
+/* About Us Section */
+#about {
+    background-color: var(--bg-secondary);
+}
+
+.story-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.story-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px var(--shadow-color);
+}
+
+.story-text h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--accent-primary);
+}
+
+.story-text p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+/* Centrer le titre de la section */
+.section-title {
+    text-align: center;
+}
+
+/* RÈGLES CRUCIALES POUR CENTRER LE BLOC IMAGE/TEXTE  'NOTRE HISTOIRE' #about */
+#about .story-content {
+    /* Assurez-vous que l'affichage Flexbox est bien activé */
+    display: flex;
+    
+    /* Limite la largeur du bloc pour qu'il ne prenne pas tout l'écran */
+    /* (Vous pouvez ajuster cette valeur, mais 1000px est une bonne base) */
+    max-width: 1000px; 
+    
+    /* Centrer le bloc story-content lui-même horizontalement */
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Centrer les éléments enfants (image et texte) à l'intérieur du bloc story-content */
+    justify-content: center; 
+    
+    /* Aligner les éléments verticalement (optionnel mais recommandé) */
+    align-items: flex-start; 
+    
+    /* Assure un peu d'espace sur les petits écrans */
+    padding: 0 15px;
+}
+
+/* Card Grid Styles */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Program Cards */
+.program-card {
+    background: var(--bg-card);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px var(--shadow-accent);
+}
+
+.program-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.program-info {
+    padding: 1.5rem;
+}
+
+.program-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.program-info p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Student Cards */
+.student-card {
+    background: var(--bg-card);
+    text-align: center;
+    padding: 2rem;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.student-card:hover {
+    transform: scale(1.05);
+}
+
+.student-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent-primary);
+    margin-bottom: 1rem;
+}
+
+.student-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.student-card p {
+    color: var(--text-secondary);
+}
+
+/* Gallery Slider */
+.gallery-slider-wrapper {
+    position: relative;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 1.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 1rem;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.gallery-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-item {
+    flex: 0 0 80%;
+    scroll-snap-align: center;
+    transition: transform 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
+    opacity: 0.4;
+    filter: blur(3px);
+    transform: scale(0.95);
+    /* Added for consistent sizing */
+    height: 450px;
+    overflow: hidden;
+}
+
+.gallery-item.active {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    /* Make image fill the parent container */
+    object-fit: cover;
+    /* This will crop and center images to fit the container */
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 2rem;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    /* Override the base button hover effects */
+    transform: none;
+    box-shadow: none;
+}
+
+.slider-btn:hover {
+    background-color: var(--accent-primary);
+    /* The hover effect is already defined above, but we'll add this to be explicit */
+    transform: none;
+    box-shadow: none;
+}
+
+.prev-slide {
+    left: 1rem;
+}
+
+.next-slide {
+    right: 1rem;
+}
+
+/* Event Cards */
+.event-card {
+    background: var(--bg-card);
+    display: flex;
+    gap: 1.5rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.event-date {
+    background-color: var(--accent-primary);
+    color: #fff;
+    padding: 1.5rem;
+    text-align: center;
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.event-date span {
+    display: block;
+}
+
+.event-date .day {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.event-date .month {
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+/*
+.event-date .year {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    margin-top: 0.75rem;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+} */
+
+.event-info {
+    padding: 1.5rem 1.5rem 1.5rem 0;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.event-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.event-info p {
+    margin-bottom: 1rem;
+}
+
+.event-info .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Locations Section */
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.location-card {
+    background: var(--bg-card);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px var(--shadow-accent);
+}
+
+.location-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.location-info {
+    padding: 1.5rem;
+}
+
+.location-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.location-info p {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+/* Community Section */
+#community,
+#programs,
+#gallery,
+#video,
+#contact {
+    background-color: var(--bg-secondary);
+}
+
+/* Ajoute une ligne de séparation en bas de la section Histoire */
+#about {
+    /* La propriété qui crée le trait */
+    border-bottom: 1px solid var(--border-input); 
+    
+    /* Ajout d'espace entre le trait et le contenu de la section #programs */
+    margin-bottom: 2rem; 
+    padding-bottom: 2rem; 
+}
+
+/* Si vous voulez que la ligne soit plus visible (comme dans le footer) */
+/* Vous pouvez utiliser une couleur plus contrastée si --border-input n'est pas assez visible */
+/* #about {
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+} 
+*/
+
+/* Separator line between #about and #programs */
+#programs {
+    border-top: 1px solid var(--border-input);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+} 
+
+
+/* Vidéo Section Styles */
+#video {
+    background-color: var(--bg-card);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    align-items: center;
+}
+
+.video-box {
+    background-color: var(--bg-secondary);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-box:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 20px var(--shadow-accent);
+}
+
+.video-box iframe {
+display: block;
+width: 100%;
+border-radius: 10px 10px 0 0;
+}
+
+.video-caption {
+text-align: center;
+padding: 1rem;
+color: var(--text-primary);
+font-size: 1rem;
+font-weight: 500;
+}
+
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial-card {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid var(--accent-primary);
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid var(--accent-primary);
+}
+
+.testimonial-card p.quote {
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+}
+
+/* Contact Us Section */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    background: var(--bg-input);
+    border: 1px solid var(--border-input);
+    border-radius: 5px;
+    color: var(--text-headings);
+    font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info i {
+    color: var(--accent-primary);
+    font-size: 1.5rem;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--bg-card);
+    padding: 4rem 1rem 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    background-color: var(--accent-primary);
+    height: 2px;
+    width: 50px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-col ul li a {
+    color: var(--text-primary);
+    transition: color 0.3s, padding-left 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.footer-col ul li a:hover {
+    color: var(--accent-primary);
+    padding-left: 5px;
+}
+
+.footer-col ul li a i {
+    font-size: 1.2rem;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-input);
+    padding-top: 2rem;
+}
+
+.footer .copyright {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+#menu,
+#close {
+    display: none;
+}
+
+/* Footer logo styling */
+.footer-logo {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    margin-left: 1rem;
+}
+
+.back-to-top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: var(--accent-primary);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+}
+
+.back-to-top-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top-btn:hover {
+    background-color: var(--accent-hover);
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.modal-overlay.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background-color: var(--bg-modal);
+    padding: 2.5rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    transform: scale(0.9);
+    transition: transform 0.4s ease;
+}
+
+.modal-content {
+    /* Propriétés existantes (ajustez si elles sont différentes du fichier) */
+    background: var(--bg-card);
+    padding: 3rem;
+    border-radius: 10px;
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    
+    /* PROPRIÉTÉS CLÉS POUR LE SCROLL */
+    /* Limite la hauteur du contenu de la modale (par exemple, à 80% de la hauteur de la fenêtre visible) */
+    max-height: 80vh; 
+    
+    /* Ajoute une barre de défilement (scroll) si le contenu dépasse la hauteur maximale */
+    overflow-y: auto; 
+}
+
+.modal-content.modal-lg {
+    max-width: 700px;
+}
+
+.modal-overlay.visible .modal-content {
+    transform: scale(1);
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 2rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: var(--text-headings);
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: var(--bg-input);
+    border: 1px solid var(--border-input);
+    border-radius: 5px;
+    color: var(--text-headings);
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+}
+
+.form-switch {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.form-switch a {
+    color: var(--accent-primary);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width:992px) {
+    .home .items {
+        grid-template-columns: 1fr;
+    }
+
+    .home .item {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    .story-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .story-image {
+        order: -1;
+    }
+}
+
+@media (max-width:780px) {
+    button {
+        padding: 0.5rem 1rem;
+        font-size: 13px;
+        line-height: 13px;
+    }
+
+    .icon {
+        padding: 0.6rem 0.7rem;
+        font-size: 13px;
+        line-height: 13px;
+    }
+
+    #menu,
+    #close {
+        display: block;
+    }
+
+    #menu.icon {
+        padding: 1rem;
+        /* Increased padding */
+        font-size: 2rem;
+        /* Increased font size */
+        line-height: 1;
+        border: 2px solid transparent;
+        /* Remove red border */
+        box-shadow: none;
+    }
+
+    #menu.icon:hover {
+        background-color: transparent;
+        transform: none;
+    }
+
+    #close {
+        position: absolute;
+        top: 1.6rem;
+        right: 1.6rem;
+        border: 2px solid #fff;
+        color: #fff;
+        font-size: 28px !important;
+        padding: 0.5rem;
+        background: transparent;
+        line-height: 1;
+        z-index: 10;
+    }
+
+    #close:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 998;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    .nav-overlay.visible {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .navigation {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 300px;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 0;
+        background-color: var(--nav-mobile-bg);
+        transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        box-shadow: 0 0 14px #0007;
+        padding: 6rem 0 2rem;
+        transform: translateX(100%);
+        z-index: 999;
+    }
+
+    .navigation.active {
+        transform: translateX(0);
+    }
+
+    .navigation .link,
+    .navigation .dropdown-toggle {
+        font-size: 20px;
+        color: #fff;
+        width: 100%;
+        padding: 0.8rem 2rem;
+        transition: background-color 0.2s;
+    }
+
+    .navigation .link:hover,
+    .navigation .dropdown-toggle:hover {
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .navigation .link:hover::after {
+        display: none;
+    }
+
+    .dropdown {
+        width: 100%;
+    }
+
+    .dropdown-toggle {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .dropdown-toggle i {
+        display: inline-block !important;
+        transition: transform 0.3s ease;
+    }
+
+    .dropdown.open .dropdown-toggle i {
+        transform: rotate(180deg);
+    }
+
+    .dropdown.open .dropdown-toggle {
+        background-color: var(--accent-primary);
+        color: #fff;
+    }
+
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        background: rgba(0, 0, 0, 0.2);
+        box-shadow: none;
+        width: 100%;
+        transform: none;
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out;
+    }
+
+    .dropdown.open .dropdown-menu {
+        max-height: 500px;
+    }
+
+    .dropdown-item {
+        padding: 0.75rem 2rem 0.75rem 3rem;
+        color: #eee;
+        font-size: 16px;
+        text-align: left;
+        width: 100%;
+    }
+
+    .dropdown-item:hover {
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .home .title {
+        font-size: 32px;
+        text-align: center;
+        padding-top: 2.4rem;
+    }
+
+    .home .desc p {
+        text-align: center;
+    }
+
+    .home .buttons {
+        justify-content: center;
+        margin-top: -1rem;
+        flex-wrap: wrap;
+    }
+
+    .header .controls .btn-promo,
+    .header .controls .btn-signup {
+        display: none;
+    }
+
+    .mobile-auth-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 1rem;
+        width: 100%;
+        justify-content: center;
+        padding: 1rem 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .mobile-auth-buttons .btn {
+        width: 100%;
+        padding: 0.75rem 2rem;
+        border-radius: 999px;
+    }
+}
+
+@media (max-width:560px) {
+    .controls {
+        gap: 0.33rem;
+    }
+
+    button {
+        padding: 0.4rem 0.8rem;
+        font-size: 11px;
+        line-height: 12px;
+    }
+
+    .icon {
+        padding: 0.4rem;
+        font-size: 12px;
+        line-height: 12px;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+/* Style pour la page permanenceadmin */
+/* Styles nécessaires à ajouter dans style.css */
+
+.opening-hours-card {
+    background: var(--bg-card);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px var(--shadow-color);
+    max-width: 400px; 
+    margin: 0 auto; 
+}
+
+.opening-hours-card .card-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--accent-primary);
+    text-align: center;
+}
+
+.hours-list {
+    list-style: none;
+    padding: 0;
+}
+
+.hours-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px dashed var(--border-input);
+    color: var(--text-primary);
+}
+
+.hours-list li:last-child {
+    border-bottom: none;
+}
+
+.hours-list .day {
+    font-weight: 500;
+}
+
+.hours-list .time {
+    font-weight: 700;
+}
+
+/* Style spécifique pour les jours fermés */
+.hours-list li.closed {
+    color: var(--border-input); /* Texte grisé pour le jour */
+}
+
+.hours-list li.closed .time {
+    color: #ff5555; /* Couleur d'alerte pour "FERMÉ" */
+}

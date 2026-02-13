@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA PARIS 14 - Permanence Administrative</title>
+    <link rel="icon" type="image/x-icon" href="images/caparis14logo.png" sizes="16x16"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="site.html#home"> <img src="images/caparis14logo.png" alt="CA PARIS 14 Logo" class="header-logo-img" /> </a>
+           <!--  <a href="#home" class="logo-link"> <span>CA PARIS</span>14</a> -->
+            <nav class="navigation" id="navigation">
+                <span class="icon" id="close"><i class='bx bx-x'></i></span>
+                <a href="site.html#home" class="link">Accueil</a>
+                <!-- <a href="#about" class="link">Notre Histoire</a> -->
+               <!-- <a href="site.html#events" class="link">Events</a> -->
+                <a href="https://sports-custom.com/caparis14/" class="link"> Boutique en ligne</a>
+                <a href="permanenceadmin.html" class="link active"> Permanence administrative</a>
+                <a href="site.html#students" class="link"> Devenir Bénévole</a>
+                <a href="site.html#contact" class="link">Contact</a>
+                <div class="dropdown">
+                    <div class="link dropdown-toggle">Nos détections <i class='bx bx-chevron-down'></i></div>
+                    <div class="dropdown-menu">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9dXSr0CWo-8KdeN_cvB4iAOsC5m2FgB_KUCd8mjSBhoRjHQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAaedS_YwhphbJv5wh9jcOVv7ci142PO0KZ9DvJ_CYKtxi5Hkg06oKq6zhXHJlA_aem_n3tjpbRqEbsF7j260Qp5Xw" class="dropdown-item">Détection section masculine</a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfWmuUTRCafI4Au2_uTIx9RbGFP1gMR7bltjbBa0g8xNF-nlQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAae8IqQcrztIQ_yN8hZDYSViVn3eQeXSQkKolDqm8WJG43PJDvieWI6R2_UCcg_aem_wrPfHuGVyzrk5hgqpQ9iHQ" class="dropdown-item">Détection section féminine</a>
+                       <!-- <a href="#programs" class="dropdown-item">Programs</a>
+                        <a href="#students" class="dropdown-item">Students</a>
+                        <a href="#gallery" class="dropdown-item">Gallery</a>
+                        <a href="#locations" class="dropdown-item">Locations</a>
+                        <a href="#community" class="dropdown-item">Community</a> -->
+                    </div>
+                </div>
+                <div class="mobile-auth-buttons">
+                    <a href="#" class="btn btn-outline mobile-nav-login modal-trigger"
+                        data-modal="login-modal">Login</a>
+                    <a href="#" class="btn btn-signup mobile-nav-signup modal-trigger" data-modal="signup-modal">Sign
+                        up</a>
+                </div>
+            </nav>
+             <div class="controls">
+                <!--Login button pas necessaire pour le moment-->
+                <button class="btn-promo btn-outline modal-trigger" data-modal="login-modal">Login</button>
+                <button class="btn-signup modal-trigger" data-modal="signup-modal">Sign up</button> 
+                <span class="icon" id="menu"><i class='bx bx-menu'></i></span>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section" id="admin-hours" style="min-height: 80vh; padding-top: 150px;">
+            <div class="container">
+                <h2 class="section-title">Permanence <span>Administrative</span></h2>
+
+                <div class="opening-hours-card fade-in visible">
+                    <p class="text-center" style="color: var(--text-secondary); margin-bottom: 2rem; text-align: center;">
+                        Vous trouverez ci-dessous les horaires de la permanence administrative 
+                        au Stade Didot (18 Avenue Marc Sangnier, 75014 Paris).
+                    </p>
+
+                    <h3 class="card-title" style="margin-top: 2rem;">Horaires d'Ouverture</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Lundi :</span>
+                            <span class="time">17H30 – 19H</span>
+                        </li>
+                        <li class="closed">
+                            <span class="day">Mardi :</span>
+                            <span class="time">FERMÉ</span>
+                        </li>
+                        <li>
+                            <span class="day">Mercredi :</span>
+                            <span class="time">14H30 – 19H</span>
+                        </li>
+                        <li>
+                            <span class="day">Jeudi :</span>
+                            <span class="time">17H30 – 19H</span>
+                        </li>
+                        <li>
+                            <span class="day">Vendredi :</span>
+                            <span class="time">17H30 – 20H</span>
+                        </li>
+                        <li class="closed">
+                            <span class="day">Samedi :</span>
+                            <span class="time">FERMÉ</span>
+                        </li>
+                        <li class="closed">
+                            <span class="day">Dimanche :</span>
+                            <span class="time">FERMÉ</span>
+                        </li>
+                    </ul>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="site.html" class="logo-link"
+                        style="justify-content: flex-start; margin-bottom: 1rem;"><span>CA</span> Paris 14</a>
+                        <br>
+                    <p>"Tous différents, tous unis, tous fiers de nos couleurs"</p>
+                    <br>
+                    <img src="images/bannière.jpg" alt="logo" style="width: 100%; border-radius: 10px;"/>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links :</h4>
+                    <br>
+                    <ul>
+                        <li><a href="https://docs.google.com/forms/d/1Xwdav5-r5_C9uhmEzFzLjxsG_kfysf8j7MMepJy27Ks/viewform?ts=6502d40c&edit_requested=true"> Devenir bénévole</a></li>
+                        <li><a href="https://sports-custom.com/caparis14/">Boutique en ligne</a></li>
+                        <li><a href="permanenceadmin.html">Permanence administrative</a></li>
+                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSd9dXSr0CWo-8KdeN_cvB4iAOsC5m2FgB_KUCd8mjSBhoRjHQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAaedS_YwhphbJv5wh9jcOVv7ci142PO0KZ9DvJ_CYKtxi5Hkg06oKq6zhXHJlA_aem_n3tjpbRqEbsF7j260Qp5Xw"> Détection section masculine</a></li>
+                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfWmuUTRCafI4Au2_uTIx9RbGFP1gMR7bltjbBa0g8xNF-nlQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAae8IqQcrztIQ_yN8hZDYSViVn3eQeXSQkKolDqm8WJG43PJDvieWI6R2_UCcg_aem_wrPfHuGVyzrk5hgqpQ9iHQ"> Détection section féminine</a></li>
+                        <li><a href="site.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suis-nous !</h4>
+                    <br>
+                    <ul>
+                        <li><a href="https://www.facebook.com/CAParis14/"><i class='bx bxl-facebook-square'></i> Facebook</a></li>
+                        <li><a href="https://x.com/CAParis14/"><i class='bx bxl-twitter'></i> Twitter</a></li>
+                        <li><a href="https://www.instagram.com/caparis_officiel/"><i class='bx bxl-instagram'></i> Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@clubathletiqueparis14"><i class='bx bxl-tiktok'></i> Tik Tok</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <br>
+                    <p>Inscrivez-vous à notre newsletter et restez informé de toutes nos nouveautés.</p>
+                    <form style="margin-top: 1rem; display: flex;">
+                        <input type="email" placeholder="Email"
+                            style="width: 100%; padding: 0.5rem; background: var(--bg-input); border: 1px solid var(--border-input); color: var(--text-headings); border-radius: 50px 0 0 50px;">
+                        <button type="submit" class="btn" style="padding: 0.5rem 1rem; border-radius: 0 50px 50px 0;">Go</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 CA PARIS 14. All Rights Reserved.</p>
+                <a href="site.html#home"> <img src="images/caparis14logo.png" alt="CA PARIS 14 logo" class="footer-logo" /> </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to the top button 
+    <a href="#admin-hours" class="back-to-top-btn" id="back-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+    -->
+
+    <div id="modals-container">
+        <div class="modal-overlay" id="login-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Login</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Login</button>
+                    <p class="form-switch">Don't have an account? <a class="switch-modal" data-current="login-modal"
+                            data-target="signup-modal">Sign up</a></p>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="signup-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Sign Up</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Create Account</button>
+                    <p class="form-switch">Already have an account? <a class="switch-modal" data-current="signup-modal"
+                            data-target="login-modal">Login</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

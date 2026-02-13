@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA PARIS 14</title>
+    <link rel="icon" type="image/x-icon" href="images/caparis14logo.png" sizes="24x24"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <header class="header" id="header">
+        <div class="container">
+           <a href="site.html#home"> <img src="images/caparis14logo.png" alt="CA PARIS 14 Logo" class="header-logo-img" /> </a>
+           <!--  <a href="#home" class="logo-link"> <span>CA PARIS</span>14</a> -->
+            <nav class="navigation" id="navigation">
+                <span class="icon" id="close"><i class='bx bx-x'></i></span>
+                <a href="#home" class="link active">Accueil</a>
+               <!-- <a href="#about" class="link">Notre Histoire</a> -->
+               <!-- <a href="#events" class="link">Events</a> -->
+                <a href="https://sports-custom.com/caparis14/" class="link"> Boutique en ligne</a>
+                <a href="permanenceadmin.html" class="link"> Permanence administrative</a>
+                <a href="site.html#students" class="link"> Devenir Bénévole</a>
+                <a href="#contact" class="link">Contact</a>
+                <div class="dropdown">
+                    <div class="link dropdown-toggle">Nos détections <i class='bx bx-chevron-down'></i></div>
+                    <div class="dropdown-menu">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9dXSr0CWo-8KdeN_cvB4iAOsC5m2FgB_KUCd8mjSBhoRjHQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAaedS_YwhphbJv5wh9jcOVv7ci142PO0KZ9DvJ_CYKtxi5Hkg06oKq6zhXHJlA_aem_n3tjpbRqEbsF7j260Qp5Xw" class="dropdown-item">Détection section masculine</a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfWmuUTRCafI4Au2_uTIx9RbGFP1gMR7bltjbBa0g8xNF-nlQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAae8IqQcrztIQ_yN8hZDYSViVn3eQeXSQkKolDqm8WJG43PJDvieWI6R2_UCcg_aem_wrPfHuGVyzrk5hgqpQ9iHQ" class="dropdown-item">Détection section féminine</a>
+                       <!-- <a href="#programs" class="dropdown-item">Programs</a>
+                        <a href="#students" class="dropdown-item">Students</a>
+                        <a href="#gallery" class="dropdown-item">Gallery</a>
+                        <a href="#locations" class="dropdown-item">Locations</a>
+                        <a href="#community" class="dropdown-item">Community</a> -->
+                    </div>
+                </div>
+                <div class="mobile-auth-buttons">
+                    <a href="#" class="btn btn-outline mobile-nav-login modal-trigger"
+                        data-modal="login-modal">Login</a>
+                    <a href="#" class="btn btn-signup mobile-nav-signup modal-trigger" data-modal="signup-modal">Sign
+                        up</a>
+                </div>
+            </nav>
+             <div class="controls">
+                <!--Login button pas necessaire pour le moment-->
+                <button class="btn-promo btn-outline modal-trigger" data-modal="login-modal">Login</button>
+                <button class="btn-signup modal-trigger" data-modal="signup-modal">Sign up</button> 
+                <span class="icon" id="menu"><i class='bx bx-menu'></i></span>
+            </div> 
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section home" id="home">
+            <div class="floating-icons"></div>
+            <div class="container">
+                <div class="items">
+                    <div class="item">
+                        <h1 class="title">
+                            Bienvenue sur le site officiel du <strong>CA PARIS 14</strong> </h1>
+                        <div class="desc">
+                            <p>
+                                Fondé en 1897, le Club Athlétique Paris 14 est un club de football historique, 
+                                de référence et populaire du 14ème arrondissement de la Capitale.
+                            </p>
+
+                            <br>
+
+                        </div>
+                        <div class="buttons">
+                            <button onclick="window.location.href='https://sports-custom.com/caparis14/'" class="btn-promo modal-trigger" >La Boutique en ligne</button>
+                            <button onclick="window.location.href='permanenceadmin.html'" class="btn-subscribe btn-outline modal-trigger">Permanence administrative</button>
+                        </div>
+                    </div>
+                    <div class="item-image">
+                        <img src="images/welcomeimage.png" alt="logo caparis14" srcset="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+            <h2 class="section-title">Notre <span>Histoire</span></h2>
+        
+            <div class="story-content">
+            
+            <div class="story-image fade-in">
+                <!-- <img src="images/caparis14logo.png" alt="rien"> -->
+            
+            
+            <div class="story-text fade-in">
+                <h3 class="about-subtitle">Les Fondations (1897)</h3>
+                <p>Le <strong>Club Athlétique de Paris 14 (CA Paris 14)</strong> est l'un des clubs de football les plus historiques de la capitale, fondé en <strong>1897</strong> sous le nom de <strong>Club Athlétique du XIVe arrondissement (CA XIVe)</strong>. C'est sous les couleurs originelles <strong>Violet et Noir</strong> que le club a forgé sa légende. Après une phase de genèse, le club s'affilie à l'USFSA et obtient sa promotion en 1re série du championnat de Paris dès 1904.</p>
+                
+                <br>
+                <br>
+
+                <img src="images/equipeancienne.jpeg" alt="photoequipe" >
+                
+                <br>
+                <br>
+                
+                <h3 class="about-subtitle">L'Âge d'Or d'Avant-Guerre (1904 – 1916)</h3>
+                <p>Le CA XIVe a connu sa période de plus grande notoriété grâce à ses performances avant la Première Guerre mondiale, se maintenant parmi les meilleurs clubs parisiens.</p>
+                <p>Notre palmarès historique témoigne de cette période faste :</p>
+                <ul class="list-style-disc" style="margin-left: 1.5rem;">
+                    <li><strong>- Quatre fois Vainqueur de la Coupe Dewar</strong> (1911, 1913, 1914 et 1916).</li>
+                    <li><strong>- Vainqueur de la Coupe Manier</strong> en 1910.</li>
+                </ul>
+                <br>
+                <p>Durant cette époque, le club a également accueilli sur ses terrains des matchs amicaux de prestige.</p>
+
+                <br>
+                
+                <h3 class="about-subtitle">L'Épreuve de la Coupe de France</h3>
+                <p>Le Club athlétique du XIVe a eu l'honneur de participer à la toute première édition de la <strong>Coupe de France</strong> (alors appelée Coupe Charles-Simon) en 1917-1918.</p>
+                <p>Durant l'entre-deux-guerres, le CA XIVe s'est illustré avec plusieurs participations en phases finales de cette compétition, atteignant notamment <strong>deux fois les 16e de finale</strong> (en 1918 et 1930).</p>
+
+                <br>
+                <br>
+
+                <img src="images/ancienmatch.jpg" alt="photoequipe" >
+
+                <br>
+                <br>
+
+                <h3 class="about-subtitle">L'Héritage d'un Club de Quartier (Depuis 1945)</h3>
+                <p>Après la Seconde Guerre mondiale, le club est revenu à ses racines, se concentrant sur son rôle de <strong>club de quartier</strong> et de formation. Il est aujourd'hui basé au <strong>Stade Didot</strong>.</p>
+                <p>Le CA Paris 14 a vu passer dans ses rangs des talents qui ont ensuite marqué le football professionnel, notamment : Marvin Martin et Tiémoué Bakayoko.</p>
+                <p>Après avoir été nommé brièvement "Club athlétique de Paris", nous avons réaffirmé notre ancrage territorial en 2017 en reprenant notre nom actuel : "Club Athlétique de Paris 14". Nous sommes fiers de notre long héritage qui se poursuit aujourd'hui sur les terrains du 14e arrondissement. <strong>"Tous différents, tous unis, tous fiers de nos couleurs" !</strong></p>
+            </div>
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="section" id="programs">
+            <div class="container">
+                <h2 class="section-title">Nos Équi<span>pes</span></h2>
+                <div class="card-grid">
+
+                    <div class="program-card fade-in">
+                        <img src="images/sectionfeminine.jpg" alt="section feminine">
+                        <div class="program-info">
+                            <h3>Section Séniors Féminine</h3>
+                            <p>La section séniors féminine regroupe les équipes féminines adultes du CA Paris 14. 
+                            Elle permet à des joueuses de tous niveaux de pratiquer le football en compétition, avec des engagements en championnat régional et des ambitions sportives fortes.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="section-senior-feminine">Savoir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="program-card fade-in">
+                        <img src="images/sectionmasculine.jpg" alt="section masculine">
+                        <div class="program-info">
+                            <h3>Section Séniors Masculine</h3>
+                            <p>La section séniors masculine est composée des équipes adultes masculines du club. 
+                            Elle offre aux joueurs une pratique compétitive et conviviale du football au sein de championnats départementaux ou régionaux, dans une dynamique d’esprit d’équipe et de performance.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="section-senior-masculine">Savoir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="program-card fade-in">
+                        <img src="images/sectionjeunesse.jpg" alt="section jeunesse">
+                        <div class="program-info">
+                            <h3>Section Jeunesse</h3>
+                            <p>La section jeunesse regroupe toutes les équipes de jeunes du club, des plus petits aux adolescents. 
+                            Elle a pour objectif de former les futurs talents du club, en mettant l’accent sur l’apprentissage du foot, le plaisir de jouer et l’éducation sportive.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="section-jeunesse">Savoir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="program-card fade-in">
+                        <img src="images/sectionsportadapte.png" alt="section sport adapté">
+                        <div class="program-info">
+                            <h3>Section Sport Adapté</h3>
+                            <p>La section Sport Adapté permet à des joueurs en situation de handicap mental et/ou psychique de vivre pleinement leur passion du football dans un cadre adapté et bienveillant. 
+                            Elle participe à l’inclusion sociale et sportive en offrant plusieurs équipes qui disputent des championnats adaptés.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="section-sport-adapte">Savoir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="program-card fade-in">
+                        <img src="images/sectionveterans.jpg" alt="section vétérans">
+                        <div class="program-info">
+                            <h3>Section Vétérans</h3>
+                            <p>La section Vétérans accueille des joueurs plus expérimentés qui souhaitent continuer à pratiquer le football au sein d’équipes amicales et compétitives. 
+                            C’est une belle opportunité pour prolonger la passion du ballon rond et renforcer les liens entre anciens joueurs du club.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="section-veterans">Savoir plus</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="students">
+            <div class="container">
+                <h2 class="section-title">Devenir Bénévole <span> Du Club</span></h2>
+                <div class="card-grid">
+                    
+                    <div class="student-card fade-in">
+                       <center> <img src="images/devenirbenevole.jpg" alt="benevole"> </center>
+                        <h3>Tu souhaites déposer ta candidature pour devenir bénévole ?</h3>
+                        <br>
+                        <button onclick="window.location.href='https://docs.google.com/forms/d/1Xwdav5-r5_C9uhmEzFzLjxsG_kfysf8j7MMepJy27Ks/viewform?ts=6502d40c&edit_requested=true'" class="btn" >Clique ici pour postuler</button>
+                    </div>
+
+                   <!--  <div class="student-card fade-in">
+                        <img src="images/p-2.jpg" alt="Student Mia">
+                        <h3>Ronaldo</h3>
+                        <p>Age: 15 | Midfielder</p>
+                    </div>
+
+                    <div class="student-card fade-in">
+                        <img src="images/p-3.jpg" alt="Student Sam">
+                        <h3>Neymar</h3>
+                        <p>Age: 44 | Goalkeeper</p>
+                    </div> -->
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Gallerie <span>Photos</span></h2>
+                <div class="gallery-slider-wrapper">
+                    <div class="gallery-grid">
+                        <div class="gallery-item fade-in"><img src="images/stadedidot.jpg"
+                                alt="Gallery Image 1" loading="lazy"></div>
+                        <div class="gallery-item fade-in"><img src="images/stadedidot2.jpg"
+                                alt="Gallery Image 2" loading="lazy"></div>
+                        <div class="gallery-item fade-in"><img src="images/stadedidot3.JPG"
+                                alt="Gallery Image 3" loading="lazy"></div>
+                        <div class="gallery-item fade-in"><img src="images/stadedidot4.JPG"
+                                alt="Gallery Image 4" loading="lazy"></div>
+                    </div>
+                    <button class="slider-btn prev-slide" id="prev-slide"><i class='bx bx-chevron-left'></i></button>
+                    <button class="slider-btn next-slide" id="next-slide"><i class='bx bx-chevron-right'></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="locations">
+            <div class="container">
+                <h2 class="section-title">Nos Articles à<span> La Une</span></h2>
+                <div class="locations-grid">
+
+                    <div class="location-card fade-in">
+                        <img src="images/journeeoctobrerose.png" alt="journeeoctobrerose">
+                        <div class="location-info">
+                            <h3>Journée sensibilisation Octobre rose</h3>
+                            <p>Dans le cadre de la campagne nationale « Octobre Rose », le CA Paris 14 s'est engagé en organisant une après-midi sportive et solidaire 
+                            dédiée à la sensibilisation à la lutte contre le cancer du sein.</p>
+                            <a href="https://caparis14.wordpress.com/2025/10/29/journee-sensibilisation-octobre-rose/" class="btn btn-details">Voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="location-card fade-in">
+                        <img src="images/nicolaspeyles.png" alt="nicolaspeyles">
+                        <div class="location-info">
+                            <h3>Nicolas, bénévole au CA Paris 14</h3>
+                            <p>« Je suis arrivé au CA Paris il a dix ans. C'est d'abord en y accompagnant ma fille de cinq ans, 
+                            qui y est venue en disant : "Je veux jouer au foot !"</p>
+                            <a href="https://caparis14.wordpress.com/2023/12/06/nicolas-benevole-au-ca-paris-14/" class="btn btn-details">Voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="location-card fade-in">
+                        <img src="images/lolacaparis14.png" alt="lolacaparis14">
+                        <div class="location-info">
+                            <h3>Lola : une Lionne de la communication pour le CA PARIS 14</h3>
+                            <p>Dans la vie de tous les jours, Lola est chargée de communication. 
+                            Dans la vie du club, cest donc naturellement qu'elle s'est engagée depuis août 2023 pour aider dans ce domaine, en plus d'être au Conseil d'Administration depuis mars 2023.</p>
+                            <a href="https://caparis14.wordpress.com/2023/11/15/lola-une-lionne-de-la-communication-pour-le-ca-paris-14-2/" class="btn btn-details">Voir plus</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="video">
+            <div class="container">
+                <h2 class="section-title">Vidéo de présent<span>ation</span></h2>
+                <div class="video-slider-wrapper">
+                <div class="video-grid fade-in">
+                    
+                    <center>
+                    <div class="video-box">
+                        <iframe width="560" 
+                        height="315" src="https://www.youtube.com/embed/_eQE8yPxZ6A?si=BqVzzm657LFcHI_t" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <br>
+                       <h3>  <p class="video-caption">Qui sommes-nous ?</p> </h3>
+                    </div>
+                    </center>
+
+                   <!--  <div class="video-box">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/z6zGuIv7znc?si=o-_MXYcEg42y2-g7"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p class="video-caption">Top 5 goals from this season</p>
+                    </div> -->
+
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Section 'Quelques mots de nos licenciés & membres' en commentaire pour plus tard -->
+       <!--  <section class="section" id="community">
+            <div class="container">
+                <h2 class="section-title">Quelques mots de nos <span>licenciés & membres</span></h2>
+                <div class="community-grid">
+                    <div class="testimonial-card fade-in">
+                        <img src="images/p-1.jpeg" alt="Player photo">
+                        <p class="quote">"The coaching here is unparalleled. They pushed me beyond my limits and helped
+                            me secure my first professional contract."</p>
+                        <p class="author">- Alex Johnson, Pro Player</p>
+                    </div>
+                    <div class="testimonial-card fade-in">
+                        <img src="images/p-2.jpg" alt="Parent photo">
+                        <p class="quote">"SportCity isn't just a club; it's a family. The supportive environment has
+                            been incredible for my son's growth, both on and off the field."</p>
+                        <p class="author">- Sarah Lee, Parent</p>
+                    </div>
+                    <div class="testimonial-card fade-in">
+                        <img src="images/p-3.jpg" alt="Scout photo">
+                        <p class="quote">"As a scout, I always keep an eye on talent from SportCity. They consistently
+                            produce technically sound and mentally tough players."</p>
+                        <p class="author">- Mark Davis, International Scout</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section class="section" id="events">
+            <div class="container">
+                <h2 class="section-title">Évènements au <span> C.A Paris 14</span></h2>
+                <div class="card-grid">
+
+                    <div class="event-card fade-in">
+                        <div class="event-date">
+                            <span class="day">29</span>
+                            <span class="month">Oct</span>
+                           <!-- <span class="year">2025</span> -->
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Octobre Rose 🎗️</h3>
+                            <p>Dans le cadre de la campagne nationale « Octobre Rose », le CA Paris 14 s'est engagé en organisant une après-midi sportive et solidaire dédiée à la sensibilisation à la lutte contre le cancer du sein.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="event-apply-modal">Apply Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="event-card fade-in">
+                        <div class="event-date">
+                            <span class="day">16</span>
+                            <span class="month">Avr</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>CA Paris 14 X PSG : Club Tour Snipes</h3>
+                            <p>Les U11 et U13 du Club Athlétique Paris XIV ont bénéficié ce mercredi 16 avril d’un entraînement préparé par les coachs du centre de formation du PSG, en présence de Griedge Mbock, défenseure centrale de l'équipe féminine.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="event-apply-modal">Apply Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="event-card fade-in">
+                        <div class="event-date">
+                            <span class="day">8</span>
+                            <span class="month">Dec</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Collecte de Noël</h3>
+                            <p>Nous faisons appel à votre solidarité pour la grande collecte de Noël des Restos du coeur !
+                                <br> <br>
+                                Au Stade Didot - Club House, du lundi au vendredi de 17h45 à 22h. </p>
+                            <a href="#" class="btn modal-trigger" data-modal="event-apply-modal">Apply Now</a>
+                        </div>
+                    </div>
+
+
+                    <div class="event-card fade-in">
+                        <div class="event-date">
+                            <span class="day">9</span>
+                            <span class="month">Oct</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Journée de l'arbitrage</h3>
+                            <p>Une séance articulée autour des bases et lois du jeu, du rôle de l'arbitre assistant et d'ateliers pratiques, avec un objectif clair: rappeler que l'arbitre est humain et essentiel au bon déroulement du match.</p>
+                            <a href="#" class="btn modal-trigger" data-modal="event-apply-modal">Apply Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Contact<span>  </span></h2>
+                <div class="contact-content">
+                    <div class="contact-info fade-in">
+                        <h3>Get In Touch</h3>
+                        <p>Pour toutes informations, vous pouvez nous contacter par téléphone, 
+                            par mail ou sur place à notre adresse.</p>
+                        <p><i class='bx bxs-map'></i> 18 Avenue Marc Sangnier, 75014 Paris (Stade Didot)</p>
+                        <p><i class='bx bxs-phone'></i> +33 7 60 26 89 19</p>
+                        <p><i class='bx bxs-envelope'></i> secretariat@caparisfootball.fr</p>
+                    </div>
+                    
+                   <!--  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2626.7274759106053!2d2.3098633!3d48.825261000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e670504110fb9f%3A0xaf078501fc3819fc!2sCA%20PARIS%2014!5e0!3m2!1sfr!2sfr!4v1765478152679!5m2!1sfr!2sfr" 
+                    width="400" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                    </iframe> -->
+
+                    <form action="/api/send" method="POST" class="contact-form fade-in">
+                        <input type="text" name="name" placeholder="Nom & Prénom" required>
+                        <br>
+                        <br>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <br>
+                        <br>
+                        <input type="number" name="phone" placeholder="Numéro de téléphone" required>
+                        <br>
+                        <br>
+                        <textarea name="message" placeholder="Ton Message" required></textarea>
+                        <br>
+                        <br>
+                        <center> <button type="submit" class="btn">Envoyer</button> </center>
+                       <!-- <button type="submit" class="btn-submit">Send Message</button> -->
+                    </form>  <!-- code gmail: mzyzxlqjhgzpviaa -->
+
+                </div>
+            </div>
+
+            <!-- 
+            <blockquote 
+            class="instagram-media" 
+            data-instgrm-permalink="https://www.instagram.com/link_of_post" 
+            data-instgrm-version="14">
+            </blockquote>
+            <script async src="//www.instagram.com/embed.js"></script>
+            -->
+
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="logo-link"
+                        style="justify-content: flex-start; margin-bottom: 1rem;"><span>CA</span> Paris 14</a>
+                        <br>
+                    <p>"Tous différents, tous unis, tous fiers de nos couleurs"</p>
+                    <br>
+                    <img src="images/bannière.jpg" alt="logo" style="width: 100%; border-radius: 10px;"/>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links :</h4>
+                    <br>
+                    <ul>
+                        <li><a href="https://docs.google.com/forms/d/1Xwdav5-r5_C9uhmEzFzLjxsG_kfysf8j7MMepJy27Ks/viewform?ts=6502d40c&edit_requested=true"> Devenir bénévole</a></li>
+                        <li><a href="https://sports-custom.com/caparis14/">Boutique en ligne</a></li>
+                        <li><a href="permanenceadmin.html">Permanence administrative</a></li>
+                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSd9dXSr0CWo-8KdeN_cvB4iAOsC5m2FgB_KUCd8mjSBhoRjHQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAaedS_YwhphbJv5wh9jcOVv7ci142PO0KZ9DvJ_CYKtxi5Hkg06oKq6zhXHJlA_aem_n3tjpbRqEbsF7j260Qp5Xw"> Détection section masculine</a></li>
+                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfWmuUTRCafI4Au2_uTIx9RbGFP1gMR7bltjbBa0g8xNF-nlQ/viewform?fbclid=PAZXh0bgNhZW0CMTEAAae8IqQcrztIQ_yN8hZDYSViVn3eQeXSQkKolDqm8WJG43PJDvieWI6R2_UCcg_aem_wrPfHuGVyzrk5hgqpQ9iHQ"> Détection section féminine</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suis-nous !</h4>
+                    <br>
+                    <ul>
+                        <li><a href="https://www.facebook.com/CAParis14/"><i class='bx bxl-facebook-square'></i> Facebook</a></li>
+                        <li><a href="https://x.com/CAParis14/"><i class='bx bxl-twitter'></i> Twitter</a></li>
+                        <li><a href="https://www.instagram.com/caparis_officiel/"><i class='bx bxl-instagram'></i> Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@clubathletiqueparis14"><i class='bx bxl-tiktok'></i> Tik Tok</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <br>
+                    <p>Inscrivez-vous à notre newsletter et restez informé de toutes nos nouveautés.</p>
+                    <form style="margin-top: 1rem; display: flex;">
+                        <input type="email" placeholder="Email"
+                            style="width: 100%; padding: 0.5rem; background: var(--bg-input); border: 1px solid var(--border-input); color: var(--text-headings); border-radius: 50px 0 0 50px;">
+                        <button type="submit" class="btn" style="padding: 0.5rem 1rem; border-radius: 0 50px 50px 0;">Go</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 CA PARIS 14. All Rights Reserved.</p>
+                <a href="site.html#home"> <img src="images/caparis14logo.png" alt="CA PARIS 14 logo" class="footer-logo" /> </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to the top button 
+    <a href="#home" class="back-to-top-btn" id="back-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+    -->
+
+    <div id="modals-container">
+        <div class="modal-overlay" id="login-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Login</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Login</button>
+                    <p class="form-switch">Don't have an account? <a class="switch-modal" data-current="login-modal"
+                            data-target="signup-modal">Sign up</a></p>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="signup-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Sign Up</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Create Account</button>
+                    <p class="form-switch">Already have an account? <a class="switch-modal" data-current="signup-modal"
+                            data-target="login-modal">Login</a></p>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="free-trial-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Start Your Free Trial</h3>
+                <p class="text-center mb-6">Sign up now to get one month of free access to our facilities and a
+                    consultation with a pro coach.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="trial-name">Full Name</label>
+                        <input type="text" id="trial-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="trial-email">Email</label>
+                        <input type="email" id="trial-email" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Claim Free Month</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="join-club-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Join The Club</h3>
+                <p class="text-center mb-6">Become a part of the SportCity family. Fill out the form below to begin your
+                    membership application.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="join-name">Full Name</label>
+                        <input type="text" id="join-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="join-email">Email</label>
+                        <input type="email" id="join-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="join-phone">Phone Number</label>
+                        <input type="tel" id="join-phone" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Submit Application</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="section-senior-feminine">
+            <div class="modal-content modal-lg">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Séniors Féminines – L’Excellence au Féminin</h3>
+                <p class="mb-4">La section Séniors Féminine du CA Paris 14 connaît une progression remarquable, couronnée par une montée historique de la SF1 en Division 3 nationale et de la SF2 en Régional 1. Forte d’un encadrement structuré depuis 2016 – préparation physique, suivi des performances, entraînements spécifiques – elle aligne aujourd’hui cinq équipes séniors, du national au loisir, ainsi qu’un large vivier de jeunes joueuses (U7F à U18F). Avec sa section sportive labellisée FFF, son partenariat avec le collège François Villon et son tournoi international Europa Cup 14, le club affirme plus que jamais sa place majeure dans le football féminin parisien.</p>
+                <br>
+                <img src="images/sectionfeminine2.png">
+                <br>
+                <p><strong>Horaire:</strong> Lundi & Mercredi, de 20h30 à 22h.</p>
+            </div>
+        </div>
+        <div class="modal-overlay" id="section-senior-masculine">
+            <div class="modal-content modal-lg">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Séniors Masculins – Compétition & Esprit d’Équipe</h3>
+                <p class="mb-4">Fort de ses 120 ans d’histoire, le CA Paris 14 a vécu des moments marquants avec sa section séniors masculine, entre ambitions nationales, périodes difficiles et anecdotes mémorables. Aujourd’hui, le club s’appuie sur une structure solide qui intègre progressivement les jeunes dès la catégorie U16, aux côtés des U18, U20 et séniors, afin d’assurer une transition harmonieuse vers le football adulte et de pérenniser l’avenir sportif du club.</p>
+                <br>
+                <img src="images/sectionmasculine2.jpg">
+                <br>
+                <p><strong>Horaire:</strong> Monday to Friday from 5 PM - 8 PM.</p>
+            </div>
+        </div>
+        
+        <div class="modal-overlay" id="section-jeunesse">
+            <div class="modal-content modal-lg">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Jeunesse – Former les Talents de Demain</h3>
+                <p class="mb-4">La Section Jeunesse du CA Paris 14 organise la pratique du football pour les filles et garçons en deux pôles : l’École de Football (U5 à U11) avec séances hebdomadaires et plateaux le samedi, et la Préformation (U12 à U14) avec deux entraînements par semaine. 
+                Les plus jeunes participent à des critériums, tandis que la catégorie U14 entre en compétitions de championnat à différents niveaux. Cette organisation éducative et sportive, reconnue par un double label FFF, vise à structurer et développer la pratique pour tous les jeunes licenciés.</p>
+                <br>
+                <img src="images/sectionjeunelabel.png">
+                <br>
+                <p><strong>Horaire:</strong> Tuesday and Thursday from 6 PM - 8 PM.</p>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="section-sport-adapte">
+            <div class="modal-content modal-lg">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Sport Adapté – Le Football pour Tous</h3>
+                <p class="mb-4">La section Sport Adapté du CA Paris 14 permet à des personnes en situation de handicap mental ou psychique de pratiquer le football dans un esprit d’inclusion et de partage. 
+                Les joueurs sont classés selon leurs capacités pour garantir l’équité en championnat, et le club aligne actuellement plusieurs équipes dans deux types de compétitions. La section, qui s’est structurée au fil du temps avec des participations en championnat FLA et des succès en championnat de France, vise avant tout le plaisir de jouer, le dépassement de soi et l’épanouissement de ses licenciés, avec des objectifs ambitieux pour les prochaines saisons.</p>
+                <br>
+                <img src="images/sectionsportadapte2.png" >
+                <br>
+                <p><strong>Horaire:</strong> Tuesday and Thursday from 6 PM - 8 PM.</p>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="section-veterans">
+            <div class="modal-content modal-lg">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Vétérans – La Passion Sans Âge</h3>
+                <p class="mb-4">Quand bien même ils appartiennent à cette section du point de vue de l’organigramme, les ANCIENS (c’est-à-dire les +35 ans, autrefois appelés les « vétérans ») occupent une place particulière dans le club, bénéficiant d’une large autonomie (en particulier pour la 3ème mi-temps au club house !). 
+                L’équipe évolue en Division 4 du District-des-Hauts-de-Seine.</p>
+                <p>BERNARD CHALARD : 06 82 27 76 24 / bernard.chalard@caparisfootball.fr</p>
+                <br>
+                <img src="images/sectionveterans2.jpg" >
+                <br>
+                <p><strong>Horaire:</strong> Tuesday and Thursday from 6 PM - 8 PM.</p>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="event-apply-modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 class="form-title">Apply for Event</h3>
+                <p class="text-center mb-6">Please fill out your details to apply for the upcoming event. Our team will
+                    review your application and get in touch.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="event-name">Full Name</label>
+                        <input type="text" id="event-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-email">Email</label>
+                        <input type="email" id="event-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-age">Age</label>
+                        <input type="number" id="event-age" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Apply Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

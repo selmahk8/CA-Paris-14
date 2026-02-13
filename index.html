@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accès au site</title>
+<link rel="icon" href="images/caparis14logo.png">
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        overflow: hidden;
+    }
+
+    #box {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        animation: fadeIn 1s ease-out;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    input {
+        padding: 12px 15px;
+        width: 80%;
+        border-radius: 10px;
+        border: none;
+        margin-bottom: 15px;
+        font-size: 16px;
+        outline: none;
+        transition: transform 0.2s;
+    }
+
+    input:focus {
+        transform: scale(1.05);
+    }
+
+    button {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        background-color: #ff6b6b;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background-color: #ff3b3b;
+        transform: scale(1.05);
+    }
+
+    #msg {
+        margin-top: 10px;
+        color: #ffbaba;
+        font-weight: bold;
+        min-height: 20px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+
+<div id="box">
+  <h2>Site en construction</h2>
+  <p>Entrez le mot de passe :</p>
+  <input type="password" id="pwd" placeholder="Mot de passe">
+  <br>
+  <button onclick="checkPwd()">Valider</button>
+  <div id="msg"></div>
+</div>
+
+
+<script>
+
+const PASSWORD = "stadedidot"; // Change mot de passe ici
+
+function checkPwd() {
+  const userPwd = document.getElementById("pwd").value;
+  const msg = document.getElementById("msg");
+
+  if (userPwd === PASSWORD) {
+    msg.style.color = "#bafabf";
+    msg.textContent = "✅ Mot de passe correct ! Redirection...";
+    setTimeout(() => {
+      window.location.href = "site.html";
+    }, 1000);
+  } else {
+    msg.style.color = "#ffbaba";
+    msg.textContent = "❌ Mot de passe incorrect !";
+    document.getElementById("pwd").value = "";
+    document.getElementById("pwd").focus();
+  }
+}
+
+// Ajoute la détection de la touche Entrée
+document.getElementById("pwd").addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    checkPwd();
+  }
+});
+
+</script>
+
+
+</body>
+</html>
